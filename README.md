@@ -1,7 +1,7 @@
 # Yearn V2 From Scratch
 This educational project recreates Yearn V2 (2021) from scratch using Solidity 0.8.35 and Foundry.
 
-I created this repository to document what I am learning at [Zealynx Academy](https://academy.zealynx.io/) and deepen my understanding of how Yarn V2 works with unit and integration tests.
+I created this repository to document what I am learning at [Zealynx Academy](https://academy.zealynx.io/) and deepen my understanding of how Yearn V2 works through unit and integration tests.
 
 ## Differences from the Original
 The original code was in Vyper.
