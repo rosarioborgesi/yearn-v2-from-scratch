@@ -114,6 +114,7 @@ contract VaultStorage {
     ///      third party would otherwise inflate totalAssets() and dilute existing depositors.
     uint256 public totalIdle;
 
+    // Underlying used in strategies
     /// @notice Sum of currentDebt across all registered strategies.
     /// @dev MUST equal Σ strategies[s].totalDebt. Maintained on report() and addStrategy().
     uint256 public totalDebt;
