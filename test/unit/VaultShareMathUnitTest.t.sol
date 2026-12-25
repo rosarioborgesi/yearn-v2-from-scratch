@@ -4,7 +4,7 @@ pragma solidity 0.8.35;
 import {Test} from "forge-std/Test.sol";
 import {VaultShareMath} from "../../src/VaultShareMath.sol";
 
-contract VaultShareMathTest is Test, VaultShareMath {
+contract VaultShareMathUnitTest is Test, VaultShareMath {
     function setUp() public {
         decimals = 18;
         totalIdle = 500e18;
@@ -16,9 +16,10 @@ contract VaultShareMathTest is Test, VaultShareMath {
     //        _shareValue         //
     ////////////////////////////////
     function test_ShareValue() public view {
-        // _shareValue = (shares x total assets) / total supply =
-        // (shares x (total idle + total debt)) / total supply =
-        // 100 shares * 1,200 DAI / 1,000 shares = 120 DAI.
+        // _shareValue = (shares x total assets) / total supply 
+        //             = (shares x (total idle + total debt)) / total supply 
+        //             = 100 shares * 1,200 DAI / 1,000 shares 
+        //             = 120 DAI.
         assertEq(_shareValue(100e18), 120e18);
     }
 
@@ -26,8 +27,9 @@ contract VaultShareMathTest is Test, VaultShareMath {
     //        _issueSharesForAmount         //
     //////////////////////////////////////////
     function test_IssueSharesForAmount() public view {
-        // _issueSharesForAmount = amout x totalSupply / totalAssets =
-        // 300 DAI * 1,000 shares / 1,200 DAI = 250 shares.
+        // _issueSharesForAmount = amout x totalSupply / totalAssets
+        //                       = 300 DAI * 1,000 shares / 1,200 DAI 
+        //                       = 250 shares.
         assertEq(_issueSharesForAmount(300e18), 250e18);
     }
 
